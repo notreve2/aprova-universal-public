@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T04:18:00.516146+00:00",
-  "count": 100,
+  "updated_at": "2026-12-16T19:26:14.793251+00:00",
+  "count": 101,
   "scan_report": [
     {
       "banca": "FGV",
       "found": 36,
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     {
@@ -475,6 +475,22 @@
         "FGV"
       ],
       "last_seen": "2026-10-06",
+      "exam_date_source": null,
+      "exam_date_confidence": "unknown"
+    },
+    {
+      "id": "fgv-38ab317245",
+      "title": "Concurso Público para Prefeitura Municipal de Parintins",
+      "banca": "FGV",
+      "status": "Em andamento",
+      "category": "Concurso / exame",
+      "source_url": "https://conhecimento.fgv.br/concursos/prefparintins",
+      "official": true,
+      "exam_date": null,
+      "tags": [
+        "FGV"
+      ],
+      "last_seen": "2026-12-16",
       "exam_date_source": null,
       "exam_date_confidence": "unknown"
     },
@@ -1393,7 +1409,7 @@
       "tags": [
         "FGV"
       ],
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
       "exam_date_source": null,
       "exam_date_confidence": "unknown"
     },
@@ -1664,9 +1680,9 @@
     }
   ],
   "date_enrichment": {
-    "run_at": "2026-12-16T04:18:00.516146+00:00",
+    "run_at": "2026-12-16T19:26:14.793251+00:00",
     "dated": 36,
-    "unknown": 64,
+    "unknown": 65,
     "method": "strict-explicit-event"
   }
 }
